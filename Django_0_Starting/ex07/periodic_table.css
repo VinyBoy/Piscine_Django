@@ -1,0 +1,151 @@
+body {
+    margin: 20px;
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+h1 {
+	text-align: center;
+}
+
+td.element {
+    position: relative;
+    width: 90px;
+    min-width: 90px;
+    height: 105px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    vertical-align: top;
+}
+
+
+td.empty {
+    width: 90px;
+    min-width: 90px;
+    height: 105px;
+    border: none;
+}
+
+
+.atomic-number {
+    position: absolute;
+    top: 5px;
+    left: 6px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.electron {
+    position: absolute;
+    top: 20px;
+    left: 6px;
+    max-width: 65px;
+    font-size: 8px;
+}
+
+.molar {
+    position: absolute;
+    top: 5px;
+    right: 6px;
+    font-size: 8px;
+}
+
+.symbol {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 30px;
+    font-weight: bold;
+    transform: translate(-50%, -55%);
+}
+
+
+.element-name {
+    position: absolute;
+    right: 2px;
+    bottom: 6px;
+    left: 2px;
+    margin: 0;
+    font-size: 10px;
+    text-align: center;
+}
+
+.element-info {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.element-info li {
+    list-style: none;
+}
+
+.element ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.element {
+    transition: transform 0.2s ease;
+}
+
+.element:hover {
+    z-index: 1;
+    transform: scale(1.08);
+}
+
+/* Métaux alcalins */
+.alkali-metal {
+    background-color: #ffb3b3;
+}
+
+/* Métaux alcalino-terreux */
+.alkaline-earth-metal {
+    background-color: #ffd59a;
+}
+
+/* Métaux de transition */
+.transition-metal {
+    background-color: #ffe699;
+}
+
+/* Métaux pauvres ou post-transition */
+.post-transition-metal {
+    background-color: #b8d8ba;
+}
+
+/* Métalloïdes */
+.metalloid {
+    background-color: #8ed1c2;
+}
+
+/* Non-métaux */
+.nonmetal {
+    background-color: #9ad0f5;
+}
+
+/* Halogènes */
+.halogen {
+    background-color: #c4b5fd;
+}
+
+/* Gaz nobles */
+.noble-gas {
+    background-color: #e2b6f0;
+}
+
+/* Lanthanides */
+.lanthanide {
+    background-color: #f9b5d0;
+}
+
+/* Actinides */
+.actinide {
+    background-color: #f29cc2;
+}
